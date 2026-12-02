@@ -1,15 +1,22 @@
-# Mi PC (Android)
+# Mi PC
 
-Launcher Android básico en Java. Muestra Roblox, Free Fire, Minecraft y el identificador de paquete de Poppy Playtime Chapter 5; detecta si cada app está instalada, usa su icono cuando está disponible y abre la aplicación o su ficha de Google Play al tocarla.
+Simulador de escritorio estilo Windows 10 para Android.
 
-## Abrir el proyecto
+## Estado
 
-1. Descarga o clona el repositorio.
-2. Abre la carpeta en Android Studio y deja que Gradle sincronice.
-3. Ejecuta la configuración `app` en un dispositivo o emulador Android.
+El proyecto inicial está preparado para una aplicación Android basada en Kotlin y Jetpack Compose.
 
-Requiere Android Studio con JDK 17 y Android SDK Platform 35. El proyecto no incluye el wrapper de Gradle.
+## Funciones previstas
 
-## Alcance actual
+- Escritorio estilo Windows 10
+- Barra de tareas
+- Menú Inicio
+- Lanzamiento de aplicaciones Android instaladas
+- Ventanas simuladas
+- Configuración básica
+- Avisos claros para apps incompatibles o con compra/licencia requerida
 
-Esta versión es un launcher de aplicaciones Android nativas; no ejecuta archivos `.exe` de Windows ni incluye Wine/Box64, matchmaking, controles remotos de otro celular o transmisión desde un PC. Esas funciones requieren componentes y trabajo adicionales y no se garantizan solo por tener 30–40 GB libres. Para juegos de pago, el usuario debe obtenerlos mediante la tienda o el proveedor oficial. La disponibilidad de cada ficha depende del país y del paquete oficial publicado por el proveedor.
+## Limitaciones
+
+Esta aplicación no instala aplicaciones por sí sola, no compra licencias ni ejecuta archivos `.exe` de Windows.
+Las aplicaciones deben estar instaladas oficialmente desde una tienda compatible y el usuario debe tener permiso para abrirlas.

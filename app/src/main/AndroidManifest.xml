@@ -1,17 +1,18 @@
 <?xml version="1.0" encoding="utf-8"?>
-<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.mipc.simulator">
+
     <queries>
-        <package android:name="com.mobentertainment.PoppyPlaytimeChapter5" />
-        <package android:name="com.roblox.client" />
-        <package android:name="com.dts.freefireth" />
-        <package android:name="com.mojang.minecraftpe" />
+        <intent>
+            <action android:name="android.intent.action.MAIN" />
+        </intent>
     </queries>
 
     <application
         android:allowBackup="true"
         android:label="Mi PC"
         android:supportsRtl="true"
-        android:theme="@style/AppTheme">
+        android:theme="@style/Theme.Material3.DayNight.NoActionBar">
         <activity
             android:name=".MainActivity"
             android:exported="true">
