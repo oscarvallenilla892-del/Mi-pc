@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Mi PC</string>
+    <string name="app_title">Mi biblioteca</string>
+    <string name="app_description">Toca un juego instalado para abrirlo. Si no está instalado, se abrirá su ficha de Google Play.</string>
+    <string name="game_installed">Instalado · Abrir</string>
+    <string name="game_not_installed">No instalado · Ver tienda</string>
+    <string name="game_icon">Icono de la aplicación</string>
+</resources>
